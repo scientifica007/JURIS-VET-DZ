@@ -135,6 +135,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1996/F1996017.PDF"
   },
   {
+    "id": "DZ-DE-2009-093",
+    "number": "09-93",
+    "title_ar": "القانون الأساسي الخاص بالموظفين المنتمين للأسلاك الخاصة بالتكوين والتعليم المهنيين",
+    "title_fr": "Statut particulier des fonctionnaires appartenant aux corps spécifiques de la formation et de l’enseignement professionnels",
+    "signature_date": "2009-02-22",
+    "journal_number": 13,
+    "publication_date": "2009-02-25",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009013.pdf"
+  },
+  {
     "id": "DZ-DE-2012-125",
     "number": "12-125",
     "title_ar": "يحدد القانون الأساسي النموذجي للمعاهد الوطنية المتخصصة في التكوين المهني",
@@ -180,6 +195,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2016/F2016067.pdf"
   },
   {
+    "id": "DZ-DE-2017-322",
+    "number": "17-322",
+    "title_ar": "تحديد الأحكام المطبقة على المتربص في المؤسسات والإدارات العمومية",
+    "title_fr": "Dispositions applicables au stagiaire dans les institutions et administrations publiques",
+    "signature_date": "2017-11-02",
+    "journal_number": 66,
+    "publication_date": "2017-11-12",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2017/A2017066.pdf",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2017/F2017066.pdf"
+  },
+  {
     "id": "DZ-DE-2018-162",
     "number": "18-162",
     "title_ar": "يحدد شروط إنشاء المؤسسة الخاصة للتكوين أو التعليم المهني وفتحها ومراقبتها",
@@ -208,6 +238,21 @@
     "fr_transcription_status": "verified",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020071.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020071.pdf"
+  },
+  {
+    "id": "DZ-DE-2021-203",
+    "number": "21-203",
+    "title_ar": "كيفيات تنفيذ المراقبة التقنية والبيداغوجية في مجال التمهين من طرف سلك المفتشين التابعين للإدارة المكلفة بالتكوين المهني",
+    "title_fr": "Modalités d’exécution du contrôle technique et pédagogique en matière d’apprentissage par le corps des inspecteurs relevant de l’administration chargée de la formation professionnelle",
+    "signature_date": "2021-05-18",
+    "journal_number": 39,
+    "publication_date": "2021-05-30",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2021/A2021039.pdf",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2021/F2021039.pdf"
   },
   {
     "id": "DZ-DE-2022-070",
@@ -255,6 +300,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026012.pdf"
   },
   {
+    "id": "DZ-DE-2026-357",
+    "number": "26-357",
+    "title_ar": "كيفيات القيام بالعمليات المشتركة لمراقبة التمهين لدى المستخدمين",
+    "title_fr": "Modalités de conduite des opérations conjointes entre les inspecteurs du travail et les inspecteurs chargés de l’apprentissage, pour le contrôle de l’apprentissage auprès des employeurs",
+    "signature_date": "2026-11-08",
+    "journal_number": 79,
+    "publication_date": "2026-11-15",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2026/A2026079.pdf",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026079.pdf"
+  },
+  {
     "id": "DZ-LAW-1981-007",
     "number": "81-07",
     "title_ar": "المتعلق بالتمهين",
@@ -298,5 +358,20 @@
     "fr_transcription_status": "transcription_pending",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2018/A2018035.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2018/F2018035.pdf"
+  },
+  {
+    "id": "DZ-ORD-2006-003",
+    "number": "06-03",
+    "title_ar": "القانون الأساسي العام للوظيفة العمومية",
+    "title_fr": "Statut général de la fonction publique",
+    "signature_date": "2006-07-15",
+    "journal_number": 46,
+    "publication_date": "2006-07-16",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2006/F2006046.pdf"
   }
 ]

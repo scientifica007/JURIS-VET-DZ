@@ -1,5 +1,20 @@
 [
   {
+    "id": "DZ-AIM-2015-06-11-VET-WILAYA",
+    "number": null,
+    "title_ar": "تنظيم مديريات التكوين والتعليم المهنيين في الولاية",
+    "title_fr": "Organisation des directions de wilaya de la formation et de l’enseignement professionnels",
+    "signature_date": "2015-06-11",
+    "journal_number": 58,
+    "publication_date": "2015-11-04",
+    "legal_status": "amended",
+    "status_as_of": "2023-12-07",
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2015/A2015058.pdf",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2015/F2015058.pdf#page=20"
+  },
+  {
     "id": "DZ-AIM-2022-03-24-UNEMPLOYMENT-TRAINING",
     "number": null,
     "title_ar": "يحدد شروط وكيفيات تنظيم التكوين لفائدة المستفيدين من منحة البطالة",
@@ -13,6 +28,21 @@
     "fr_transcription_status": "transcription_pending",
     "joradp_ar": null,
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2022/F2022025.pdf"
+  },
+  {
+    "id": "DZ-AIM-2023-05-17-VET-WILAYA",
+    "number": null,
+    "title_ar": "تعديل وتتميم قرار 11 يونيو 2015 المتضمن تنظيم مديريات التكوين والتعليم المهنيين في الولاية",
+    "title_fr": "Modification et complément de l’arrêté interministériel du 11 juin 2015 portant organisation des directions de wilaya de la formation et de l’enseignement professionnels",
+    "signature_date": "2023-05-17",
+    "journal_number": 79,
+    "publication_date": "2023-12-07",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2023/A2023079.pdf",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2023/F2023079.pdf#page=21"
   },
   {
     "id": "DZ-AIM-2026-02-15-UNEMPLOYMENT-TRAINING",
@@ -135,6 +165,36 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1996/F1996017.PDF"
   },
   {
+    "id": "DZ-DE-2000-233",
+    "number": "2000-233",
+    "title_ar": "قواعد تنظيم مصالح التكوين المهني في الولاية وسيرها",
+    "title_fr": "Règles d’organisation et de fonctionnement des services de la formation professionnelle de wilaya",
+    "signature_date": "2000-08-14",
+    "journal_number": 50,
+    "publication_date": "2000-08-16",
+    "legal_status": "repealed",
+    "status_as_of": "2014-03-09",
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2000/F2000050.PDF#page=10"
+  },
+  {
+    "id": "DZ-DE-2003-089",
+    "number": "03-89",
+    "title_ar": "تنظيم المفتشية العامة في وزارة التكوين والتعليم المهنيين وسيرها",
+    "title_fr": "Organisation et fonctionnement de l’inspection générale du ministère de la formation et de l’enseignement professionnels",
+    "signature_date": "2003-03-03",
+    "journal_number": 15,
+    "publication_date": "2003-03-05",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2003/F2003015.pdf#page=28"
+  },
+  {
     "id": "DZ-DE-2009-093",
     "number": "09-93",
     "title_ar": "القانون الأساسي الخاص بالموظفين المنتمين للأسلاك الخاصة بالتكوين والتعليم المهنيين",
@@ -163,6 +223,21 @@
     "fr_transcription_status": "verified",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2012/A2012017.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2012/F2012017.pdf"
+  },
+  {
+    "id": "DZ-DE-2014-098",
+    "number": "14-98",
+    "title_ar": "قواعد تنظيم مديريات التكوين والتعليم المهنيين في الولاية وسيرها",
+    "title_fr": "Règles d’organisation et de fonctionnement des directions de wilaya de la formation et de l’enseignement professionnels",
+    "signature_date": "2014-03-04",
+    "journal_number": 13,
+    "publication_date": "2014-03-09",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "unknown",
+    "fr_transcription_status": "unknown",
+    "joradp_ar": "https://joradp.dz/FTP/JO-ARABE/2014/A2014013.pdf#page=20",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2014/F2014013.pdf#page=18"
   },
   {
     "id": "DZ-DE-2014-140",

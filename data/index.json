@@ -345,6 +345,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2018/F2018036.pdf"
   },
   {
+    "id": "DZ-DE-2020-294",
+    "number": "20-294",
+    "title_ar": "شروط تعيين معلم التمهين ومهامه وكيفيات منح منحة التأطير البيداغوجي للمتمهنين",
+    "title_fr": "Désignation et missions du maître d’apprentissage et prime d’encadrement pédagogique des apprentis",
+    "signature_date": "2020-10-12",
+    "journal_number": 62,
+    "publication_date": "2020-10-14",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2020/A2020062.pdf#page=8",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020062.pdf#page=6"
+  },
+  {
     "id": "DZ-DE-2020-340",
     "number": "20-340",
     "title_ar": "يعدل ويتمم المرسوم التنفيذي رقم 18-162 المتعلق بالمؤسسة الخاصة للتكوين أو التعليم المهني",
@@ -390,6 +405,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2022/F2022011.pdf"
   },
   {
+    "id": "DZ-DE-2023-270",
+    "number": "23-270",
+    "title_ar": "توجيه المترشحين نحو مناصب التمهين وتنصيبهم لدى المستخدمين",
+    "title_fr": "Orientation des candidats vers les postes d’apprentissage et placement auprès des employeurs",
+    "signature_date": "2023-07-04",
+    "journal_number": 47,
+    "publication_date": "2023-07-12",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2023/A2023047.pdf#page=14",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2023/F2023047.pdf#page=13"
+  },
+  {
     "id": "DZ-DE-2024-074",
     "number": "24-74",
     "title_ar": "يحدد شروط وكيفيات تنظيم وتتويج التكوين المهني المتواصل",
@@ -418,6 +448,21 @@
     "fr_transcription_status": "transcription_pending",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2026/A2026012.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026012.pdf"
+  },
+  {
+    "id": "DZ-DE-2026-137",
+    "number": "26-137",
+    "title_ar": "كيفيات استفادة المتمهن من الإيواء لدى المستخدم أو في إقامة مؤسسة عمومية للتكوين المهني",
+    "title_fr": "Modalités de bénéfice de l’hébergement de l’apprenti chez l’employeur ou en internat public de formation professionnelle",
+    "signature_date": "2026-03-30",
+    "journal_number": 27,
+    "publication_date": "2026-04-12",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2026/A2026027.pdf#page=18",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026027.pdf#page=15"
   },
   {
     "id": "DZ-DE-2026-357",

@@ -30,6 +30,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009063.pdf#page=44"
   },
   {
+    "id": "DZ-AIM-2009-12-09-STAFF-INTEGRATION",
+    "number": null,
+    "title_ar": "تنظيم التكوين التكميلي للإدماج في رتبتي نائب مقتصد مسير ومقتصد مسير",
+    "title_fr": "Formation complémentaire pour l’intégration des sous-intendants gestionnaires et intendants gestionnaires",
+    "signature_date": "2009-12-09",
+    "journal_number": 9,
+    "publication_date": "2010-02-03",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2010/A2010009.pdf#page=13",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2010/F2010009.pdf#page=11"
+  },
+  {
     "id": "DZ-AIM-2010-04-19-INFEP-ORG",
     "number": null,
     "title_ar": "التنظيم الداخلي للمعهد الوطني للتكوين والتعليم المهنيين (INFEP)",
@@ -178,6 +193,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020038.pdf#page=17",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020038.pdf#page=16"
+  },
+  {
+    "id": "DZ-AIM-2021-03-07-STAFF-ACTIVITY",
+    "number": null,
+    "title_ar": "وضع بعض أسلاك التكوين والتعليم المهنيين في حالة القيام بالخدمة لدى مراكز تكوين مستخدمي الجماعات المحلية",
+    "title_fr": "Placement en position d’activité de certains corps de la formation professionnelle auprès des centres de formation des collectivités locales",
+    "signature_date": "2021-03-07",
+    "journal_number": 20,
+    "publication_date": "2021-03-17",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2021/A2021020.pdf#page=22",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2021/F2021020.pdf#page=22"
   },
   {
     "id": "DZ-AIM-2022-01-09-VET-EXAM-CENTRE",
@@ -804,9 +834,9 @@
     "publication_date": "2009-02-25",
     "legal_status": "unknown",
     "status_as_of": null,
-    "ar_transcription_status": "unknown",
+    "ar_transcription_status": "source_locator_only",
     "fr_transcription_status": "unknown",
-    "joradp_ar": null,
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2009/A2009013.pdf#page=5",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009013.pdf"
   },
   {

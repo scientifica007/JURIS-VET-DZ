@@ -525,6 +525,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1982/F1982036.pdf"
   },
   {
+    "id": "DZ-D-1984-355",
+    "number": "84-355",
+    "title_ar": "تحديد قائمة مراكز التكوين المهني والتمهين",
+    "title_fr": "Liste des centres de formation professionnelle et de l’apprentissage",
+    "signature_date": "1984-11-24",
+    "journal_number": 61,
+    "publication_date": "1984-11-28",
+    "legal_status": "repealed",
+    "status_as_of": "1991-03-06",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/1984/A1984061.pdf#page=16",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1984/F1984061.pdf#page=11"
+  },
+  {
     "id": "DZ-D-1986-241",
     "number": "86-241",
     "title_ar": null,
@@ -823,6 +838,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2010/A2010020.pdf#page=13",
     "joradp_fr": "https://joradp.dz/FTP/jo-francais/2010/F2010020.pdf#page=11"
+  },
+  {
+    "id": "DZ-DE-2011-295",
+    "number": "11-295",
+    "title_ar": "إنشاء مراكز التكوين المهني والتمهين وتحويل ملحقة إلى مركز",
+    "title_fr": "Création de centres de formation professionnelle et de l’apprentissage et érection d’une annexe en centre",
+    "signature_date": "2011-08-18",
+    "journal_number": 48,
+    "publication_date": "2011-08-24",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2011/A2011048.pdf#page=11",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2011/F2011048.pdf#page=9"
   },
   {
     "id": "DZ-DE-2012-125",

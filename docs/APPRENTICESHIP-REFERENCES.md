@@ -18,3 +18,12 @@
 
 - القانون 18-10، المواد 22–25 للعقد والفترة التجريبية، 26–28 للمصالحة وما يليها، 29–34 للفسخ والتصريح العائلي: [العربية ص11–12](https://joradp.dz/FTP/jo-arabe/2018/A2018035.pdf#page=11) · [الفرنسية ص10–11](https://www.joradp.dz/FTP/jo-francais/2018/F2018035.pdf#page=10).
 - [استمارة عقد التمهين المنشورة لدى الوزارة](https://mvet.gov.dz/wp-content/uploads/2025/01/contrat_apprentissage.pdf#page=1)؛ رابط لوثيقة إجرائية، لا قيد لنص تنظيمي جديد. لا تُخلط مع مقرر التوجيه الوارد في المرسوم 23-270.
+
+## السلسلة التاريخية للأجر المسبق والتمهين
+
+- [المرسوم 81-392، العدد 52 لسنة 1981 (ع)](https://www.joradp.dz/FTP/JO-ARABE/1981/A1981052.pdf#page=73) · [ف](https://www.joradp.dz/FTP/JO-FRANCAIS/1981/F1981052.pdf#page=46). المادتان 12 و13: [ع](https://www.joradp.dz/FTP/JO-ARABE/1981/A1981052.pdf#page=74) · [ف](https://www.joradp.dz/FTP/JO-FRANCAIS/1981/F1981052.pdf#page=47).
+- [المرسوم 91-519، العدد 68 لسنة 1991 (ع)](https://www.joradp.dz/FTP/JO-ARABE/1991/A1991068.pdf#page=29) · [ف](https://www.joradp.dz/FTP/JO-FRANCAIS/1991/F1991068.pdf#page=23). تعديل المادتين 12 و15 من 81-392.
+- [المرسوم 95-31، العدد 04 لسنة 1995 (ع)](https://www.joradp.dz/FTP/JO-ARABE/1995/A1995004.pdf#page=9) · [ف](https://www.joradp.dz/FTP/JO-FRANCAIS/1995/F1995004.pdf#page=7). يعدل ويتمم 91-519.
+- المادتان 75 و76 من [القانون 18-10، العدد 35 لسنة 2018 (ع)](https://www.joradp.dz/FTP/JO-ARABE/2018/A2018035.pdf#page=16) · [ف](https://www.joradp.dz/FTP/JO-FRANCAIS/2018/F2018035.pdf#page=14). وللإلغاء الصريح لأحكام 81-392 المعدل والمتمم: [المادة 6 من 20-123 (ع)](https://www.joradp.dz/FTP/JO-ARABE/2020/A2020031.pdf#page=7) · [ف](https://www.joradp.dz/FTP/JO-FRANCAIS/2020/F2020031.pdf#page=7).
+
+هذه إحالات للمقارنة التاريخية، وليست أساسًا لاستخراج نسب لعقود حديثة من نص ملغى.

@@ -135,6 +135,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026076.pdf#page=18"
   },
   {
+    "id": "DZ-D-1981-392",
+    "number": "81-392",
+    "title_ar": "تطبيق أحكام القانون 81-07 المتعلق بالتمهين",
+    "title_fr": "Application de la loi 81-07 relative à l’apprentissage",
+    "signature_date": "1981-12-26",
+    "journal_number": 52,
+    "publication_date": "1981-12-29",
+    "legal_status": "repealed",
+    "status_as_of": "2020-05-30",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/1981/A1981052.pdf#page=73",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/1981/F1981052.pdf#page=46"
+  },
+  {
     "id": "DZ-D-1982-298",
     "number": "82-298",
     "title_ar": "المتعلق بتنظيم التكوين المهني في المؤسسة وتمويله",
@@ -195,6 +210,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1986/F1986038.pdf"
   },
   {
+    "id": "DZ-DE-1991-519",
+    "number": "91-519",
+    "title_ar": "تعديل المرسوم 81-392 المتعلق بتطبيق أحكام التمهين",
+    "title_fr": "Modification du décret 81-392 portant application des dispositions relatives à l’apprentissage",
+    "signature_date": "1991-12-22",
+    "journal_number": 68,
+    "publication_date": "1991-12-25",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/1991/A1991068.pdf#page=29",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/1991/F1991068.pdf#page=23"
+  },
+  {
     "id": "DZ-DE-1992-027",
     "number": "92-27",
     "title_ar": "يتضمن القانون الأساسي النموذجي لمراكز التكوين المهني والتمهين",
@@ -223,6 +253,21 @@
     "fr_transcription_status": "verified_operational_articles",
     "joradp_ar": "https://www.joradp.dz/FTP/Jo-Arabe/1993/A1993014.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1993/F1993014.pdf"
+  },
+  {
+    "id": "DZ-DE-1995-031",
+    "number": "95-31",
+    "title_ar": "تعديل وتتميم المرسوم 91-519 المتعلق بتطبيق أحكام التمهين",
+    "title_fr": "Modification et complément du décret 91-519 portant application des dispositions relatives à l’apprentissage",
+    "signature_date": "1995-01-18",
+    "journal_number": 4,
+    "publication_date": "1995-01-29",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/1995/A1995004.pdf#page=9",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/1995/F1995004.pdf#page=7"
   },
   {
     "id": "DZ-DE-1996-092",

@@ -1,5 +1,20 @@
 [
   {
+    "id": "DZ-AIM-2004-10-28-INSFP-BRANCHES",
+    "number": null,
+    "title_ar": "الفروع المهنية للمعاهد الوطنية المتخصصة بموجب قرار 28 أكتوبر 2004",
+    "title_fr": "Branches professionnelles des instituts nationaux spécialisés de formation professionnelle",
+    "signature_date": "2004-10-28",
+    "journal_number": 5,
+    "publication_date": "2005-01-12",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2005/A2005005.pdf#page=24",
+    "joradp_fr": "https://joradp.dz/FTP/jo-francais/2005/F2005005.pdf#page=21"
+  },
+  {
     "id": "DZ-AIM-2015-06-11-VET-WILAYA",
     "number": null,
     "title_ar": "تنظيم مديريات التكوين والتعليم المهنيين في الولاية",
@@ -208,6 +223,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/Jo-Arabe/1986/A1986038.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1986/F1986038.pdf"
+  },
+  {
+    "id": "DZ-DE-1990-235",
+    "number": "90-235",
+    "title_ar": "القانون الأساسي النموذجي السابق للمعاهد الوطنية المتخصصة في التكوين المهني",
+    "title_fr": "Ancien statut-type des instituts nationaux spécialisés de formation professionnelle",
+    "signature_date": "1990-07-28",
+    "journal_number": 32,
+    "publication_date": "1990-08-01",
+    "legal_status": "repealed",
+    "status_as_of": "2012-03-25",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/Jo-Arabe/1990/A1990032.PDF#page=13",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/1990/F1990032.pdf#page=11"
   },
   {
     "id": "DZ-DE-1991-519",

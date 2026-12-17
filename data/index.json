@@ -210,6 +210,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1993/F1993014.pdf"
   },
   {
+    "id": "DZ-DE-1996-092",
+    "number": "96-92",
+    "title_ar": "تكوين الموظفين وتحسين مستواهم وتجديد معلوماتهم",
+    "title_fr": "Formation, perfectionnement et recyclage des fonctionnaires",
+    "signature_date": "1996-03-03",
+    "journal_number": 16,
+    "publication_date": "1996-03-06",
+    "legal_status": "repealed",
+    "status_as_of": "2020-07-28",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/1996/A1996016.pdf",
+    "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1996/F1996016.pdf#page=4"
+  },
+  {
     "id": "DZ-DE-1996-099",
     "number": "96-99",
     "title_ar": null,
@@ -373,6 +388,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2020/A2020031.pdf#page=7",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020031.pdf#page=7"
+  },
+  {
+    "id": "DZ-DE-2020-194",
+    "number": "20-194",
+    "title_ar": "تكوين الموظفين والأعوان العموميين وتحسين مستواهم في المؤسسات والإدارات العمومية",
+    "title_fr": "Formation et perfectionnement des fonctionnaires et agents publics dans les institutions et administrations publiques",
+    "signature_date": "2020-07-25",
+    "journal_number": 43,
+    "publication_date": "2020-07-28",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020043.pdf#page=4",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020043.pdf#page=5"
   },
   {
     "id": "DZ-DE-2020-240",

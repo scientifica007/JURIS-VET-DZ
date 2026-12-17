@@ -45,6 +45,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2015/F2015058.pdf#page=20"
   },
   {
+    "id": "DZ-AIM-2016-01-11-IEP-CLASS",
+    "number": null,
+    "title_ar": "يحدد تصنيف معهد التعليم المهني وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Fixant la classification de l’institut d’enseignement professionnel et les conditions d’accès aux postes supérieurs en relevant",
+    "signature_date": "2016-01-11",
+    "journal_number": 12,
+    "publication_date": "2016-02-28",
+    "legal_status": "repealed",
+    "status_as_of": "2023-08-29",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2016/A2016012.pdf#page=23",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2016/F2016012.pdf#page=19"
+  },
+  {
     "id": "DZ-AIM-2016-02-23-CFPA",
     "number": null,
     "title_ar": "التنظيم الداخلي لمركز التكوين المهني والتمهين",
@@ -90,6 +105,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2019/F2019042.pdf#page=23"
   },
   {
+    "id": "DZ-AIM-2020-05-27-IEP-CLASS",
+    "number": null,
+    "title_ar": "يعدل ويتمم قرار 11 يناير 2016 بشأن تصنيف معهد التعليم المهني",
+    "title_fr": "Modifiant et complétant l’arrêté du 11 janvier 2016 relatif à la classification de l’IEP",
+    "signature_date": "2020-05-27",
+    "journal_number": 38,
+    "publication_date": "2020-06-30",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020038.pdf#page=17",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020038.pdf#page=16"
+  },
+  {
     "id": "DZ-AIM-2022-01-09-VET-EXAM-CENTRE",
     "number": null,
     "title_ar": "التنظيم الداخلي للمركز الوطني للامتحانات والمسابقات لقطاع التكوين والتعليم المهنيين",
@@ -118,6 +148,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022026.pdf#page=19",
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022026.pdf#page=17"
+  },
+  {
+    "id": "DZ-AIM-2022-02-16-IEP-CLASS",
+    "number": null,
+    "title_ar": "يعدل قرار 11 يناير 2016 بشأن تصنيف معهد التعليم المهني",
+    "title_fr": "Modifiant l’arrêté du 11 janvier 2016 relatif à la classification de l’IEP",
+    "signature_date": "2022-02-16",
+    "journal_number": 26,
+    "publication_date": "2022-04-14",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2022/A2022026.pdf#page=17",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2022/F2022026.pdf#page=15"
   },
   {
     "id": "DZ-AIM-2022-02-16-INSFP-CLASS",
@@ -193,6 +238,21 @@
     "fr_transcription_status": "unknown",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2023/A2023079.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2023/F2023079.pdf#page=21"
+  },
+  {
+    "id": "DZ-AIM-2023-06-18-IEP-CLASS",
+    "number": null,
+    "title_ar": "يحدد تصنيف معهد التعليم المهني وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Fixant la classification de l’institut d’enseignement professionnel et les conditions d’accès aux postes supérieurs en relevant",
+    "signature_date": "2023-06-18",
+    "journal_number": 56,
+    "publication_date": "2023-08-29",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2023/A2023056.pdf#page=16",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2023/F2023056.pdf#page=15"
   },
   {
     "id": "DZ-AIM-2023-10-31-CFPA-CLASS",
@@ -523,6 +583,21 @@
     "fr_transcription_status": "unknown",
     "joradp_ar": null,
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2003/F2003015.pdf#page=28"
+  },
+  {
+    "id": "DZ-DE-2008-293",
+    "number": "08-293",
+    "title_ar": "يحدد القانون الأساسي النموذجي لمعاهد التعليم المهني",
+    "title_fr": "Fixant le statut-type des instituts d’enseignement professionnel",
+    "signature_date": "2008-09-20",
+    "journal_number": 54,
+    "publication_date": "2008-09-21",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2008/A2008054.pdf#page=14",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2008/F2008054.pdf#page=12"
   },
   {
     "id": "DZ-DE-2009-093",

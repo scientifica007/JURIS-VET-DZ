@@ -180,6 +180,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2019/F2019042.pdf#page=23"
   },
   {
+    "id": "DZ-AIM-2019-05-27-STAFF-DEGREES",
+    "number": null,
+    "title_ar": "قائمة تخصصات الشهادات المطلوبة للالتحاق ببعض رتب أسلاك التكوين والتعليم المهنيين",
+    "title_fr": "Liste des spécialités des diplômes requis pour l’accès à certains grades des corps spécifiques de la formation et de l’enseignement professionnels",
+    "signature_date": "2019-05-27",
+    "journal_number": 43,
+    "publication_date": "2019-07-07",
+    "legal_status": "amended",
+    "status_as_of": "2025-12-23",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2019/A2019043.pdf#page=12",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2019/F2019043.pdf#page=11"
+  },
+  {
     "id": "DZ-AIM-2020-05-27-IEP-CLASS",
     "number": null,
     "title_ar": "يعدل ويتمم قرار 11 يناير 2016 بشأن تصنيف معهد التعليم المهني",
@@ -403,6 +418,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2024/A2024024.pdf#page=19",
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2024/F2024024.pdf#page=17"
+  },
+  {
+    "id": "DZ-AIM-2025-11-05-STAFF-DEGREES",
+    "number": null,
+    "title_ar": "تعديل وتتميم قائمة تخصصات شهادات الالتحاق ببعض رتب التكوين والتعليم المهنيين",
+    "title_fr": "Modification et complément de la liste des spécialités des diplômes requis pour l’accès à certains grades de la formation et de l’enseignement professionnels",
+    "signature_date": "2025-11-05",
+    "journal_number": 85,
+    "publication_date": "2025-12-23",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2025/A2025085.pdf?znjo=85#page=21",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025085.pdf?znjo=85#page=20"
   },
   {
     "id": "DZ-AIM-2026-02-15-UNEMPLOYMENT-TRAINING",

@@ -24,3 +24,8 @@
 - [09-93، الأصل العربي، المواد 11–14](https://joradp.dz/FTP/jo-arabe/2009/A2009013.pdf#page=5) · [مهام المفتشين، ص15](https://joradp.dz/FTP/jo-arabe/2009/A2009013.pdf#page=15).
 - [قرار 9 ديسمبر 2009، عربي ص13](https://www.joradp.dz/FTP/jo-arabe/2010/A2010009.pdf#page=13) · [فرنسي ص11](https://www.joradp.dz/FTP/jo-francais/2010/F2010009.pdf#page=11). يخص الإدماج في رتبتي نائب مقتصد مسير ومقتصد مسير، لا ترسيم الأساتذة.
 - [قرار 7 مارس 2021، عربي ص22](https://www.joradp.dz/FTP/JO-arabe/2021/A2021020.pdf#page=22) · [فرنسي ص22](https://www.joradp.dz/FTP/jo-francais/2021/F2021020.pdf#page=22). إجراء خاص بأسلاك وتعداد محددين لدى مراكز مستخدمي الجماعات المحلية.
+
+## تخصصات الشهادات المطلوبة للتوظيف في رتب التدريب المهني
+
+- [قرار 27 مايو 2019: الأصل العربي ص12](https://www.joradp.dz/FTP/jo-arabe/2019/A2019043.pdf#page=12) · [الفرنسية ص11](https://www.joradp.dz/FTP/jo-francais/2019/F2019043.pdf#page=11) · [المادة 5: قرار فتح المسابقة، العربية ص22](https://www.joradp.dz/FTP/jo-arabe/2019/A2019043.pdf#page=22).
+- [تعديل 5 نوفمبر 2025: العربية ص21–25](https://www.joradp.dz/FTP/JO-ARABE/2025/A2025085.pdf?znjo=85#page=22) · [الفرنسية ص20–23](https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025085.pdf?znjo=85#page=20). يعدل المادة 2، ويميز المسابقة عن الاختبار المهني الاستثنائي لرتبة أستاذ التكوين المهني. لا يثبت فتح مسابقة.

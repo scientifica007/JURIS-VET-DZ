@@ -555,6 +555,36 @@
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/1990/F1990032.pdf#page=11"
   },
   {
+    "id": "DZ-DE-1991-064",
+    "number": "91-64",
+    "title_ar": "قائمة مراكز التكوين المهني والتمهين",
+    "title_fr": "Liste des centres de formation professionnelle et de l’apprentissage",
+    "signature_date": "1991-03-02",
+    "journal_number": 10,
+    "publication_date": "1991-03-06",
+    "legal_status": "amended",
+    "status_as_of": "1991-10-27",
+    "ar_transcription_status": "source_not_verified",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1991/F1991010.pdf#page=4"
+  },
+  {
+    "id": "DZ-DE-1991-396",
+    "number": "91-396",
+    "title_ar": "تعديل وتتميم قائمة مراكز التكوين المهني والتمهين بموجب 91-64",
+    "title_fr": "Modification et complément de la liste des centres de formation professionnelle et d’apprentissage fixée par le décret 91-64",
+    "signature_date": "1991-10-22",
+    "journal_number": 52,
+    "publication_date": "1991-10-27",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_not_verified",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1991/F1991052.pdf#page=13"
+  },
+  {
     "id": "DZ-DE-1991-519",
     "number": "91-519",
     "title_ar": "تعديل المرسوم 81-392 المتعلق بتطبيق أحكام التمهين",

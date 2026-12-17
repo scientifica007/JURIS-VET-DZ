@@ -15,6 +15,21 @@
     "joradp_fr": "https://joradp.dz/FTP/jo-francais/2005/F2005005.pdf#page=21"
   },
   {
+    "id": "DZ-AIM-2009-07-12-IEP-ORG",
+    "number": null,
+    "title_ar": "يحدد التنظيم الداخلي لمعهد التعليم المهني",
+    "title_fr": "Fixant l’organisation interne de l’institut d’enseignement professionnel",
+    "signature_date": "2009-07-12",
+    "journal_number": 63,
+    "publication_date": "2009-11-04",
+    "legal_status": "amended",
+    "status_as_of": "2022-12-26",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2009/A2009063.pdf#page=49",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009063.pdf#page=44"
+  },
+  {
     "id": "DZ-AIM-2013-05-22-INSFP-CLASS",
     "number": null,
     "title_ar": "يحدد تصنيف المعهد الوطني المتخصص في التكوين المهني وشروط الالتحاق بالمناصب العليا التابعة له",
@@ -193,6 +208,21 @@
     "fr_transcription_status": "transcription_pending",
     "joradp_ar": null,
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2022/F2022025.pdf"
+  },
+  {
+    "id": "DZ-AIM-2022-11-06-IEP-ORG",
+    "number": null,
+    "title_ar": "يعدل ويتمم قرار 12 يوليو 2009 المحدد للتنظيم الداخلي لمعهد التعليم المهني",
+    "title_fr": "Modifiant et complétant l’arrêté du 12 juillet 2009 fixant l’organisation interne de l’IEP",
+    "signature_date": "2022-11-06",
+    "journal_number": 87,
+    "publication_date": "2022-12-26",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2022/A2022087.pdf#page=17",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2022/F2022087.pdf#page=15"
   },
   {
     "id": "DZ-AIM-2023-01-29-CFPA",
@@ -592,12 +622,27 @@
     "signature_date": "2008-09-20",
     "journal_number": 54,
     "publication_date": "2008-09-21",
-    "legal_status": "unknown",
-    "status_as_of": null,
+    "legal_status": "amended",
+    "status_as_of": "2021-12-27",
     "ar_transcription_status": "source_locator_only",
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2008/A2008054.pdf#page=14",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2008/F2008054.pdf#page=12"
+  },
+  {
+    "id": "DZ-DE-2008-294",
+    "number": "08-294",
+    "title_ar": "يحدد كيفيات إحداث شهادة التعليم المهني من الدرجة الأولى وشهادة التعليم المهني من الدرجة الثانية",
+    "title_fr": "Fixant les modalités de création du DEP1 et du DEP2",
+    "signature_date": "2008-09-20",
+    "journal_number": 54,
+    "publication_date": "2008-09-21",
+    "legal_status": "repealed",
+    "status_as_of": "2017-07-23",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2008/A2008054.pdf#page=17",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2008/F2008054.pdf#page=15"
   },
   {
     "id": "DZ-DE-2009-093",
@@ -703,6 +748,21 @@
     "fr_transcription_status": "verified",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2016/A2016067.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2016/F2016067.pdf"
+  },
+  {
+    "id": "DZ-DE-2017-212",
+    "number": "17-212",
+    "title_ar": "يحدد كيفيات إحداث الشهادات المتوجة لأطوار التعليم المهني",
+    "title_fr": "Fixant les modalités de création des diplômes sanctionnant les cycles de l’enseignement professionnel",
+    "signature_date": "2017-07-20",
+    "journal_number": 44,
+    "publication_date": "2017-07-23",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2017/A2017044.pdf#page=5",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2017/F2017044.pdf#page=5"
   },
   {
     "id": "DZ-DE-2017-322",
@@ -853,6 +913,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2021/A2021041.pdf#page=13",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2021/F2021041.pdf#page=13"
+  },
+  {
+    "id": "DZ-DE-2021-522",
+    "number": "21-522",
+    "title_ar": "يعدل ويتمم 08-293 المحدد للقانون الأساسي النموذجي لمعاهد التعليم المهني",
+    "title_fr": "Modifiant et complétant le décret 08-293 fixant le statut-type des instituts d’enseignement professionnel",
+    "signature_date": "2021-12-26",
+    "journal_number": 97,
+    "publication_date": "2021-12-27",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2021/A2021097.pdf#page=19",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2021/F2021097.pdf#page=16"
   },
   {
     "id": "DZ-DE-2022-070",

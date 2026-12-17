@@ -75,6 +75,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2016/F2016012.pdf#page=19"
   },
   {
+    "id": "DZ-AIM-2016-01-11-IFEP-CLASS",
+    "number": null,
+    "title_ar": "تصنيف معهد التكوين والتعليم المهنيين وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Classification de l’institut de formation et d’enseignement professionnels et conditions d’accès à ses postes supérieurs",
+    "signature_date": "2016-01-11",
+    "journal_number": 16,
+    "publication_date": "2016-03-13",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2016/A2016016.pdf#page=22",
+    "joradp_fr": "https://joradp.dz/FTP/jo-francais/2016/F2016016.pdf#page=20"
+  },
+  {
     "id": "DZ-AIM-2016-02-23-CFPA",
     "number": null,
     "title_ar": "التنظيم الداخلي لمركز التكوين المهني والتمهين",
@@ -673,6 +688,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2009/A2009061.pdf#page=18",
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2009/F2009061.pdf#page=15"
+  },
+  {
+    "id": "DZ-DE-2010-099",
+    "number": "10-99",
+    "title_ar": "القانون الأساسي النموذجي لمعاهد التكوين والتعليم المهنيين (IFEP)",
+    "title_fr": "Statut-type des instituts de formation et d’enseignement professionnels (IFEP)",
+    "signature_date": "2010-03-18",
+    "journal_number": 20,
+    "publication_date": "2010-03-24",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2010/A2010020.pdf#page=13",
+    "joradp_fr": "https://joradp.dz/FTP/jo-francais/2010/F2010020.pdf#page=11"
   },
   {
     "id": "DZ-DE-2012-125",

@@ -690,6 +690,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009013.pdf"
   },
   {
+    "id": "DZ-DE-2009-316",
+    "number": "09-316",
+    "title_ar": "القانون الأساسي للمعهد الوطني للتكوين والتعليم المهنيين (INFEP)",
+    "title_fr": "Statut de l’institut national de la formation et de l’enseignement professionnels (INFEP)",
+    "signature_date": "2009-10-06",
+    "journal_number": 57,
+    "publication_date": "2009-10-07",
+    "legal_status": "amended",
+    "status_as_of": "2020-12-27",
+    "ar_transcription_status": "source_not_verified",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009057.pdf#page=11"
+  },
+  {
     "id": "DZ-DE-2009-345",
     "number": "09-345",
     "title_ar": "كيفيات إحداث الشهادات التي تتوج دورات التكوين المهني الأولي",
@@ -913,6 +928,21 @@
     "fr_transcription_status": "verified",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020071.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020071.pdf"
+  },
+  {
+    "id": "DZ-DE-2020-388",
+    "number": "20-388",
+    "title_ar": "تعديل وتتميم القانون الأساسي للمعهد الوطني للتكوين والتعليم المهنيين (INFEP)",
+    "title_fr": "Modification et complément du statut de l’institut national de la formation et de l’enseignement professionnels (INFEP)",
+    "signature_date": "2020-12-19",
+    "journal_number": 78,
+    "publication_date": "2020-12-27",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_not_verified",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": null,
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020078.pdf#page=12"
   },
   {
     "id": "DZ-DE-2021-042",

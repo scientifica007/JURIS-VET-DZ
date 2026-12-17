@@ -45,6 +45,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2016/F2016039.pdf#page=27"
   },
   {
+    "id": "DZ-AIM-2019-03-27-SPECIAL-ORG",
+    "number": null,
+    "title_ar": "يحدد التنظيم الداخلي للمركز المتخصص في التكوين المهني والتمهين للأشخاص المعوقين جسديا",
+    "title_fr": "Fixant l’organisation interne du centre de formation professionnelle et de l’apprentissage spécialisé pour personnes handicapées physiques",
+    "signature_date": "2019-03-27",
+    "journal_number": 42,
+    "publication_date": "2019-06-30",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2019/A2019042.pdf#page=25",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2019/F2019042.pdf#page=23"
+  },
+  {
     "id": "DZ-AIM-2022-01-09-VET-EXAM-CENTRE",
     "number": null,
     "title_ar": "التنظيم الداخلي للمركز الوطني للامتحانات والمسابقات لقطاع التكوين والتعليم المهنيين",
@@ -150,6 +165,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026076.pdf#page=18"
   },
   {
+    "id": "DZ-AM-2018-07-09-SPECIAL-ZONES",
+    "number": null,
+    "title_ar": "يحدد المقاطعات الجغرافية للمراكز المتخصصة في التكوين المهني والتمهين للأشخاص المعوقين جسديا",
+    "title_fr": "Fixant les circonscriptions géographiques des centres de formation professionnelle et de l’apprentissage spécialisés pour personnes handicapées physiques",
+    "signature_date": "2018-07-09",
+    "journal_number": 55,
+    "publication_date": "2018-09-09",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2018/A2018055.pdf#page=21",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2018/F2018055.pdf#page=20"
+  },
+  {
     "id": "DZ-AM-2018-11-04-PRIVATE-CSEC",
     "number": null,
     "title_ar": "يحدد دفتر الشروط المتعلق بإنشاء المؤسسة الخاصة للتكوين أو التعليم المهني وفتحها ومراقبتها",
@@ -178,6 +208,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020068.pdf#page=10",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020068.pdf#page=10"
+  },
+  {
+    "id": "DZ-AM-2022-10-19-SPECIAL-PEDAGOGY",
+    "number": null,
+    "title_ar": "يحدد المقاييس والكيفيات البيداغوجية الخاصة بالتكوين المهني للأشخاص ذوي الاحتياجات الخاصة",
+    "title_fr": "Fixant les normes et les modalités pédagogiques spécifiques à la formation professionnelle des personnes aux besoins spécifiques",
+    "signature_date": "2022-10-19",
+    "journal_number": 85,
+    "publication_date": "2022-12-19",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022085.pdf#page=20",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022085.pdf#page=18"
   },
   {
     "id": "DZ-D-1981-392",
@@ -463,6 +508,21 @@
     "fr_transcription_status": "verified",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2014/A2014026.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2014/F2014026.pdf"
+  },
+  {
+    "id": "DZ-DE-2016-184",
+    "number": "16-184",
+    "title_ar": "يحدد مهام وكيفيات تنظيم وسير المراكز المتخصصة في التكوين المهني والتمهين للأشخاص المعوقين جسديا",
+    "title_fr": "Fixant les missions et les modalités d’organisation et de fonctionnement des centres de formation professionnelle et de l’apprentissage spécialisés pour personnes handicapées physiques",
+    "signature_date": "2016-06-22",
+    "journal_number": 39,
+    "publication_date": "2016-06-29",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2016/A2016039.pdf#page=5",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2016/F2016039.pdf#page=5"
   },
   {
     "id": "DZ-DE-2016-282",
@@ -778,6 +838,21 @@
     "fr_transcription_status": "transcription_pending",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2018/A2018035.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2018/F2018035.pdf"
+  },
+  {
+    "id": "DZ-LAW-2025-001",
+    "number": "25-01",
+    "title_ar": "يتعلق بحماية الأشخاص ذوي الاحتياجات الخاصة وترقيتهم",
+    "title_fr": "Relative à la protection et à la promotion des personnes ayant des besoins spécifiques",
+    "signature_date": "2025-02-20",
+    "journal_number": 12,
+    "publication_date": "2025-02-23",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2025/A2025012.pdf#page=9",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025012.pdf#page=9"
   },
   {
     "id": "DZ-MO-2012-04-18-VET-DIPLOMAS",

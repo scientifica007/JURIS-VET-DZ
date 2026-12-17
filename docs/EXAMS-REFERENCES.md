@@ -3,7 +3,7 @@
 
 | الموضوع | الإحالة في 16-282 | موضع النشر بالعربية | النسخة الفرنسية |
 | --- | --- | --- | --- |
-| التقييم الدوري والامتحان النهائي العام | المادة 7 | [العدد 67 لسنة 2016، ص10](https://www.joradp.dz/FTP/JO-ARABE/2016/A2016067.pdf#page=10) | [ص10](https://www.joradp.dz/FTP/JO-FRANCAIS/2016/F2016067.pdf#page=10) |
+| التقييم الدوري والامتحان النهائي العام | المادة 7 | [العدد 67 لسنة 2016، ص11](https://www.joradp.dz/FTP/JO-ARABE/2016/A2016067.pdf#page=11) | [ص10](https://www.joradp.dz/FTP/JO-FRANCAIS/2016/F2016067.pdf#page=10) |
 | تسليم الشهادات، قرار 12 ديسمبر 2017 | المادة 8 | [العدد 09 لسنة 2018، ص20–23](https://www.joradp.dz/FTP/JO-ARABE/2018/A2018009.pdf#page=20) | [ص18–20](https://www.joradp.dz/FTP/JO-FRANCAIS/2018/F2018009.pdf#page=18) |
 | المترشحون الأحرار، قرار 19 ديسمبر 2018 | المادتان 11 و12 | [العدد 05 لسنة 2019، ص18–20](https://www.joradp.dz/FTP/JO-ARABE/2019/A2019005.pdf#page=18) | [ص16–18](https://www.joradp.dz/FTP/JO-FRANCAIS/2019/F2019005.pdf#page=16) |
 | الامتحانات المهنية المحددة بالمرسوم، قرار 19 ديسمبر 2018 | المادتان 9 و10 | [العدد 07 لسنة 2019، ص22–24](https://www.joradp.dz/FTP/JO-ARABE/2019/A2019007.pdf#page=22) | [ص21–22](https://www.joradp.dz/FTP/JO-FRANCAIS/2019/F2019007.pdf#page=21) |

@@ -555,6 +555,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/Jo-Francais/1986/F1986038.pdf"
   },
   {
+    "id": "DZ-D-1987-202",
+    "number": "87-202",
+    "title_ar": "تعديل وتتميم قائمة مراكز التكوين المهني والتمهين",
+    "title_fr": "Modification et complément de la liste des centres de formation professionnelle et de l’apprentissage",
+    "signature_date": "1987-09-01",
+    "journal_number": 36,
+    "publication_date": "1987-09-02",
+    "legal_status": "repealed",
+    "status_as_of": "1991-03-06",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/1987/A1987036.pdf#page=13",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1987/F1987036.PDF#page=9"
+  },
+  {
     "id": "DZ-DE-1990-235",
     "number": "90-235",
     "title_ar": "القانون الأساسي النموذجي السابق للمعاهد الوطنية المتخصصة في التكوين المهني",
@@ -579,9 +594,9 @@
     "publication_date": "1991-03-06",
     "legal_status": "amended",
     "status_as_of": "1991-10-27",
-    "ar_transcription_status": "source_not_verified",
+    "ar_transcription_status": "source_locator_only",
     "fr_transcription_status": "source_locator_only",
-    "joradp_ar": null,
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/1991/A1991010.pdf#page=3",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/1991/F1991010.pdf#page=4"
   },
   {

@@ -150,6 +150,36 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026076.pdf#page=18"
   },
   {
+    "id": "DZ-AM-2018-11-04-PRIVATE-CSEC",
+    "number": null,
+    "title_ar": "يحدد دفتر الشروط المتعلق بإنشاء المؤسسة الخاصة للتكوين أو التعليم المهني وفتحها ومراقبتها",
+    "title_fr": "Fixant le cahier des charges relatif à la création, à l’ouverture et au contrôle d’un établissement privé de formation ou d’enseignement professionnel",
+    "signature_date": "2018-11-04",
+    "journal_number": 76,
+    "publication_date": "2018-12-19",
+    "legal_status": "amended",
+    "status_as_of": "2020-11-17",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2018/A2018076.pdf#page=14",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2018/F2018076.pdf#page=13"
+  },
+  {
+    "id": "DZ-AM-2020-08-19-PRIVATE-CSEC",
+    "number": null,
+    "title_ar": "يعدل ويتمم قرار 4 نوفمبر 2018 المتعلق بدفتر شروط المؤسسات الخاصة للتكوين أو التعليم المهني",
+    "title_fr": "Modifiant et complétant l’arrêté du 4 novembre 2018 relatif au cahier des charges de l’établissement privé de formation ou d’enseignement professionnel",
+    "signature_date": "2020-08-19",
+    "journal_number": 68,
+    "publication_date": "2020-11-17",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2020/A2020068.pdf#page=10",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020068.pdf#page=10"
+  },
+  {
     "id": "DZ-D-1981-392",
     "number": "81-392",
     "title_ar": "تطبيق أحكام القانون 81-07 المتعلق بالتمهين",

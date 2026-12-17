@@ -105,6 +105,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026023.pdf"
   },
   {
+    "id": "DZ-AIM-2026-09-20-APPRENTICE-HOUSING",
+    "number": null,
+    "title_ar": "مبلغ المساهمة المالية للمتمهن في مصاريف الإيواء في إقامة المؤسسة العمومية للتكوين المهني",
+    "title_fr": "Contribution financière de l’apprenti aux frais d’hébergement en internat public de formation professionnelle",
+    "signature_date": "2026-09-20",
+    "journal_number": 76,
+    "publication_date": "2026-10-29",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2026/A2026076.pdf#page=19",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026076.pdf#page=18"
+  },
+  {
     "id": "DZ-D-1982-298",
     "number": "82-298",
     "title_ar": "المتعلق بتنظيم التكوين المهني في المؤسسة وتمويله",
@@ -345,6 +360,36 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2018/F2018036.pdf"
   },
   {
+    "id": "DZ-DE-2020-123",
+    "number": "20-123",
+    "title_ar": "كيفيات دفع شبه الراتب للمتمهنين",
+    "title_fr": "Modalités de versement du présalaire à l’apprenti",
+    "signature_date": "2020-05-19",
+    "journal_number": 31,
+    "publication_date": "2020-05-30",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2020/A2020031.pdf#page=7",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020031.pdf#page=7"
+  },
+  {
+    "id": "DZ-DE-2020-240",
+    "number": "20-240",
+    "title_ar": "تحديد مبلغ الأجر المرجعي",
+    "title_fr": "Montant du salaire de référence",
+    "signature_date": "2020-08-31",
+    "journal_number": 52,
+    "publication_date": "2020-09-02",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2020/A2020052.pdf#page=8",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2020/F2020052.pdf#page=8"
+  },
+  {
     "id": "DZ-DE-2020-294",
     "number": "20-294",
     "title_ar": "شروط تعيين معلم التمهين ومهامه وكيفيات منح منحة التأطير البيداغوجي للمتمهنين",
@@ -478,6 +523,21 @@
     "fr_transcription_status": "unknown",
     "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2026/A2026079.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026079.pdf"
+  },
+  {
+    "id": "DZ-DP-2026-001",
+    "number": "26-01",
+    "title_ar": "تحديد الأجر الوطني الأدنى المضمون",
+    "title_fr": "Salaire national minimum garanti",
+    "signature_date": "2026-01-07",
+    "journal_number": 1,
+    "publication_date": "2026-01-08",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://joradp.dz/FTP/jo-arabe/2026/A2026001.pdf#page=7",
+    "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2026/F2026001.pdf#page=8"
   },
   {
     "id": "DZ-LAW-1981-007",

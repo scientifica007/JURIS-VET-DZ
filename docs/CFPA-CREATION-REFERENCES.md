@@ -12,3 +12,8 @@
 
 - [84-355: ملحق 1984، تبسة، العربية ص20](https://www.joradp.dz/FTP/jo-arabe/1984/A1984061.pdf#page=20) · [الفرنسية ص13](https://joradp.dz/FTP/jo-francais/1984/F1984061.pdf#page=13). مرجع تاريخي ألغته المادة 2 من 91-64.
 - [11-295: أصل المرسوم وجدول الإنشاءات (أ)، العربية ص11](https://www.joradp.dz/FTP/JO-ARABE/2011/A2011048.pdf#page=11) · [الجدول (أ)، الفرنسية ص10](https://www.joradp.dz/FTP/JO-FRANCAIS/2011/F2011048.pdf#page=10). بئر المقدم، 12-16، في جدول الإنشاءات لا التحويلات.
+
+## العدد 61 لسنة 2014: الفرق بين الإنشاء والتحويل
+
+- [14-290: ملحق المعاهد، العربية ص15](https://www.joradp.dz/FTP/JO-ARABE/2014/A2014061.pdf#page=15) · [الفرنسية ص14](https://www.joradp.dz/FTP/JO-FRANCAIS/2014/F2014061.pdf#page=14). معهد بئر العاتر ضمن الإنشاءات؛ بوحجار 2 هو المركز المحول.
+- [14-291: جدول المراكز المنشأة، العربية ص17](https://www.joradp.dz/FTP/JO-ARABE/2014/A2014061.pdf#page=17) · [الفرنسية ص15](https://www.joradp.dz/FTP/JO-FRANCAIS/2014/F2014061.pdf#page=15). أم علي 12-17 وبكارية 12-18.

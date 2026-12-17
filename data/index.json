@@ -15,6 +15,21 @@
     "joradp_fr": "https://joradp.dz/FTP/jo-francais/2005/F2005005.pdf#page=21"
   },
   {
+    "id": "DZ-AIM-2013-05-22-INSFP-CLASS",
+    "number": null,
+    "title_ar": "يحدد تصنيف المعهد الوطني المتخصص في التكوين المهني وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Fixant la classification de l’institut national spécialisé de formation professionnelle et les conditions d’accès aux postes supérieurs en relevant",
+    "signature_date": "2013-05-22",
+    "journal_number": 43,
+    "publication_date": "2014-07-13",
+    "legal_status": "repealed",
+    "status_as_of": "2024-04-07",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2014/A2014043.pdf#page=28",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2014/F2014043.pdf#page=26"
+  },
+  {
     "id": "DZ-AIM-2015-06-11-VET-WILAYA",
     "number": null,
     "title_ar": "تنظيم مديريات التكوين والتعليم المهنيين في الولاية",
@@ -45,6 +60,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2016/F2016039.pdf#page=27"
   },
   {
+    "id": "DZ-AIM-2016-10-11-CFPA-CLASS",
+    "number": null,
+    "title_ar": "يحدد تصنيف مركز التكوين المهني والتمهين وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Fixant la classification du centre de formation professionnelle et de l’apprentissage et les conditions d’accès aux postes supérieurs en relevant",
+    "signature_date": "2016-10-11",
+    "journal_number": 75,
+    "publication_date": "2016-12-21",
+    "legal_status": "repealed",
+    "status_as_of": "2024-02-25",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2016/A2016075.pdf#page=21",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2016/F2016075.pdf#page=19"
+  },
+  {
     "id": "DZ-AIM-2019-03-27-SPECIAL-ORG",
     "number": null,
     "title_ar": "يحدد التنظيم الداخلي للمركز المتخصص في التكوين المهني والتمهين للأشخاص المعوقين جسديا",
@@ -73,6 +103,36 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022006.pdf#page=26",
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022006.pdf#page=22"
+  },
+  {
+    "id": "DZ-AIM-2022-02-16-CFPA-CLASS",
+    "number": null,
+    "title_ar": "يعدل قرار 11 أكتوبر 2016 لتصنيف مركز التكوين المهني والتمهين",
+    "title_fr": "Modifiant l’arrêté du 11 octobre 2016 relatif à la classification du CFPA",
+    "signature_date": "2022-02-16",
+    "journal_number": 26,
+    "publication_date": "2022-04-14",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022026.pdf#page=19",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022026.pdf#page=17"
+  },
+  {
+    "id": "DZ-AIM-2022-02-16-INSFP-CLASS",
+    "number": null,
+    "title_ar": "يعدل قرار 22 مايو 2013 لتصنيف المعهد الوطني المتخصص في التكوين المهني",
+    "title_fr": "Modifiant l’arrêté du 22 mai 2013 relatif à la classification de l’INSFP",
+    "signature_date": "2022-02-16",
+    "journal_number": 26,
+    "publication_date": "2022-04-14",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022026.pdf#page=15",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022026.pdf#page=14"
   },
   {
     "id": "DZ-AIM-2022-03-24-UNEMPLOYMENT-TRAINING",
@@ -133,6 +193,36 @@
     "fr_transcription_status": "unknown",
     "joradp_ar": "https://www.joradp.dz/FTP/jo-arabe/2023/A2023079.pdf",
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2023/F2023079.pdf#page=21"
+  },
+  {
+    "id": "DZ-AIM-2023-10-31-CFPA-CLASS",
+    "number": null,
+    "title_ar": "يحدد تصنيف مركز التكوين المهني والتمهين وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Fixant la classification du centre de formation professionnelle et de l’apprentissage et les conditions d’accès aux postes supérieurs en relevant",
+    "signature_date": "2023-10-31",
+    "journal_number": 13,
+    "publication_date": "2024-02-25",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2024/A2024013.pdf#page=23",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2024/F2024013.pdf#page=21"
+  },
+  {
+    "id": "DZ-AIM-2023-11-19-INSFP-CLASS",
+    "number": null,
+    "title_ar": "يحدد تصنيف المعهد الوطني المتخصص في التكوين المهني وشروط الالتحاق بالمناصب العليا التابعة له",
+    "title_fr": "Fixant la classification de l’institut national spécialisé de formation professionnelle et les conditions d’accès aux postes supérieurs en relevant",
+    "signature_date": "2023-11-19",
+    "journal_number": 24,
+    "publication_date": "2024-04-07",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_locator_only",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2024/A2024024.pdf#page=19",
+    "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2024/F2024024.pdf#page=17"
   },
   {
     "id": "DZ-AIM-2026-02-15-UNEMPLOYMENT-TRAINING",

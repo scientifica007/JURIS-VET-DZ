@@ -30,6 +30,21 @@
     "joradp_fr": "https://www.joradp.dz/FTP/jo-francais/2009/F2009063.pdf#page=44"
   },
   {
+    "id": "DZ-AIM-2010-04-19-INFEP-ORG",
+    "number": null,
+    "title_ar": "التنظيم الداخلي للمعهد الوطني للتكوين والتعليم المهنيين (INFEP)",
+    "title_fr": "Organisation interne de l’institut national de la formation et de l’enseignement professionnels (INFEP)",
+    "signature_date": "2010-04-19",
+    "journal_number": 53,
+    "publication_date": "2010-09-15",
+    "legal_status": "amended",
+    "status_as_of": "2022-01-25",
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_not_verified",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2010/A2010053.pdf?znjo=53#page=18",
+    "joradp_fr": null
+  },
+  {
     "id": "DZ-AIM-2011-09-13-IFEP-ORG",
     "number": null,
     "title_ar": "التنظيم الداخلي لمعهد التكوين والتعليم المهنيين (IFEP)",
@@ -178,6 +193,21 @@
     "fr_transcription_status": "source_locator_only",
     "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022006.pdf#page=26",
     "joradp_fr": "https://www.joradp.dz/FTP/JO-FRANCAIS/2022/F2022006.pdf#page=22"
+  },
+  {
+    "id": "DZ-AIM-2022-01-10-INFEP-ORG",
+    "number": null,
+    "title_ar": "تعديل وتتميم التنظيم الداخلي للمعهد الوطني للتكوين والتعليم المهنيين (INFEP)",
+    "title_fr": "Modification et complément de l’organisation interne de l’institut national de la formation et de l’enseignement professionnels (INFEP)",
+    "signature_date": "2022-01-10",
+    "journal_number": 7,
+    "publication_date": "2022-01-25",
+    "legal_status": "unknown",
+    "status_as_of": null,
+    "ar_transcription_status": "source_locator_only",
+    "fr_transcription_status": "source_not_verified",
+    "joradp_ar": "https://www.joradp.dz/FTP/JO-ARABE/2022/A2022007.pdf#page=11",
+    "joradp_fr": null
   },
   {
     "id": "DZ-AIM-2022-02-16-CFPA-CLASS",
